@@ -15,5 +15,13 @@ fun main()
         calificacion = entrada.toFloat()
         cal.aggCalificacion(calificacion)
     }
+    ///Llamadas a las funciones
     cal.imprimirCalf()
+    cal.calcularProm()
+    println("Reprobados:")
+    cal.reprobados()
+    println("Aprobados: ")
+    cal.aprobados()
+    cal.obtCalificacioMax()
+    cal.obtCalificacioMin()
 }
